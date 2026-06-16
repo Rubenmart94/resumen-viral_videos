@@ -1,0 +1,56 @@
+{
+  "channel_name": "Resumen Viral Semanal",
+  "idioma": "es",
+
+  "_comentario_rotacion": "Cada viernes se elige UNA categoria segun el numero de semana ISO. Rota en este orden. Edita la lista para cambiar el orden o añadir/quitar.",
+  "categorias_rotacion": ["deportes", "mundo", "tecnologia"],
+
+  "categorias": {
+    "mundo": {
+      "titulo": "Lo más viral del MUNDO esta semana",
+      "gdelt_query": "(breaking OR viral OR mundo)",
+      "google_news_topic": "WORLD",
+      "hashtags": ["#noticias", "#mundo", "#viral", "#actualidad"]
+    },
+    "deportes": {
+      "titulo": "Lo más viral del DEPORTE esta semana",
+      "gdelt_query": "(football OR soccer OR sports OR Champions OR LaLiga)",
+      "google_news_topic": "SPORTS",
+      "hashtags": ["#deportes", "#futbol", "#viral", "#resumen"]
+    },
+    "tecnologia": {
+      "titulo": "Lo más viral en TECNOLOGÍA esta semana",
+      "gdelt_query": "(technology OR AI OR tech OR gadget OR viral)",
+      "google_news_topic": "TECHNOLOGY",
+      "hashtags": ["#tecnologia", "#ia", "#viral", "#tech"]
+    }
+  },
+
+  "video": {
+    "n_noticias": 5,
+    "duracion_max_seg": 180,
+    "palabras_objetivo": 430,
+    "voz": "es-ES-AlvaroNeural",
+    "musica_volumen": 0.10,
+    "formatos": ["16:9", "9:16"]
+  },
+
+  "youtube": {
+    "category_id": "25",
+    "_comentario_privacidad": "Empieza en 'private' o 'unlisted'. YouTube fuerza privado en proyectos API sin verificar. Cambia a 'public' cuando verifiques el proyecto.",
+    "privacy_status": "private",
+    "made_for_kids": false
+  },
+
+  "llm": {
+    "_comentario": "proveedor: 'gemini' (free tier) o 'groq' (free). La clave va en GitHub Secrets.",
+    "proveedor": "gemini",
+    "modelo_gemini": "gemini-2.5-flash",
+    "modelo_groq": "llama-3.3-70b-versatile"
+  },
+
+  "whisper": {
+    "modelo": "base",
+    "_comentario": "tiny=más rápido, base=buen equilibrio en CI. Para subtítulos en español usa base o small."
+  }
+}
