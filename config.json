@@ -44,7 +44,7 @@
 
   "llm": {
     "_comentario": "proveedor: 'gemini' (free tier) o 'groq' (free). La clave va en GitHub Secrets.",
-    "proveedor": "gemini",
+    "proveedor": "groq",
     "modelo_gemini": "gemini-2.5-flash",
     "modelo_groq": "llama-3.3-70b-versatile"
   },
